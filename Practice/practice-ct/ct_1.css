@@ -1,0 +1,86 @@
+.head{
+background : hsl(215, 53%, 27%);
+color: #f3efef;
+padding: 20px 30px;
+
+border-radius: 5px;
+display: flex;
+align-items: center;
+gap: 10px;
+
+}
+.logo{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #fff;
+    color: #1e3a5f;
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.name{
+    font-size: 22px;
+    font-weight: bold;
+}
+.head a.f{
+     margin-left: auto;
+}
+.head a{
+    color: #f3f0f0;
+    margin-left: 18px;
+}
+
+.body{
+    background-color: #5bc0be;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+}
+.h{
+    color: #2563eb;
+}
+.card{
+    background-color: aliceblue;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;         
+    gap: 14px;
+}
+
+.view {
+    height: 30px;
+    width: 120px;
+    background-color: aliceblue;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-radius: 10px;
+   border: 2px solid black;
+
+}
+.footer {
+    background: #1e3a5f;
+    color: #fff;
+    padding: 20px 30px;
+margin-top: 20px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.fo a{
+    
+    color: #fff; 
+    margin-left: 15px;
+}
+.fo{
+    margin-left: auto;
+}
