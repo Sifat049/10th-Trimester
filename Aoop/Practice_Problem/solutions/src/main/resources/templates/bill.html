@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Shopping Bill</title></head>
+<body>
+
+<h1>Shopping Bill</h1>
+
+<form action="/bill" method="post">
+    Item Name: <input type="text" name="itemName" required> <br><br>
+    Unit Price: <input type="number" name="unitPrice" step="any" required> <br><br>
+    Quantity: <input type="number" name="quantity" required> <br><br>
+    Category:
+    <select name="category">
+        <option value="Electronics">Electronics</option>
+        <option value="Grocery">Grocery</option>
+        <option value="Clothing">Clothing</option>
+    </select>
+    <br><br>
+    <button type="submit">Generate Bill</button>
+</form>
+
+<div th:if="${total != null}">
+    <h2>Bill</h2>
+    <p>Item: <span th:text="${item.itemName}"></span></p>
+    <p>Category: <span th:text="${item.category}"></span></p>
+    <p>Subtotal: <span th:text="${subtotal}"></span></p>
+    <p>Discount (<span th:text="${discountPercent}"></span>%): <span th:text="${discount}"></span></p>
+    <p>VAT (5%): <span th:text="${vat}"></span></p>
+    <p>Total Payable: <span th:text="${total}"></span></p>
+</div>
+
+<p><a href="/practice">Back</a></p>
+</body>
+</html>

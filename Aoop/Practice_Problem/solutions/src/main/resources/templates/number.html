@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Number Checker</title></head>
+<body>
+
+<h1>Number Checker</h1>
+
+<form action="/number" method="post">
+    Enter a number: <input type="number" name="number" required> <br><br>
+    Check for:
+    <select name="type">
+        <option value="even">Even or Odd</option>
+        <option value="prime">Prime or Not</option>
+        <option value="palindrome">Palindrome or Not</option>
+        <option value="factorial">Factorial</option>
+        <option value="fibonacci">Fibonacci (first N terms)</option>
+    </select>
+    <br><br>
+    <button type="submit">Check</button>
+</form>
+
+<div th:if="${answer != null}">
+    <h2>Result</h2>
+    <p>Number: <span th:text="${numberCheck.number}"></span></p>
+    <p>Check type: <span th:text="${numberCheck.type}"></span></p>
+    <p>Answer: <span th:text="${answer}"></span></p>
+</div>
+
+<p><a href="/practice">Back</a></p>
+</body>
+</html>

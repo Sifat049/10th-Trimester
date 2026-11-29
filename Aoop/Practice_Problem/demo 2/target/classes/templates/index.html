@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.w3.org/1999/xhtml">
+
+<head>
+
+    <title>
+        Student Form
+    </title>
+
+</head>
+
+
+<body>
+
+
+<h1>
+    Student Information
+</h1>
+
+
+
+<form action="/submit" method="post">
+
+
+    Name:
+
+    <input type="text" name="name">
+
+    <br><br>
+
+
+    ID:
+
+    <input type="number" name="id">
+
+    <br><br>
+
+
+    CGPA:
+
+    <input type="text" name="cgpa">
+
+    <br><br>
+
+
+    <input type="submit" value="Submit">
+
+
+</form>
+<p>
+    Status:
+    <span th:text="${greeting}">
+</span>
+    <span th:text="${serverTime}">
+</span>
+</p>
+
+<a href="/students">
+    <button type="button">View Students</button>
+</a>
+</body>
+
+</html>

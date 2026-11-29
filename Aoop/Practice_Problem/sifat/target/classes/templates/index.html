@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Salary Calculator</title>
+</head>
+<body>
+
+<h1>Employee Salary Calculator</h1>
+
+<form action="/calculate" method="post">
+    Name: <input type="text" name="name"> <br><br>
+    Basic Salary: <input type="number" name="basic" step="any"> <br><br>
+    <button type="submit">Calculate</button>
+</form>
+
+<div th:if="${net != null}">
+    <h2>Result</h2>
+    <p>Name: <span th:text="${employee.name}"></span></p>
+    <p>Basic: <span th:text="${employee.basic}"></span></p>
+    <p>Bonus (20%): <span th:text="${bonus}"></span></p>
+    <p>Tax (10% if basic &gt; 50000): <span th:text="${tax}"></span></p>
+    <p>Net Salary: <span th:text="${net}"></span></p>
+</div>
+</body>
+</html>

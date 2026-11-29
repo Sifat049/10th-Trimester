@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Temperature Converter</title></head>
+<body>
+
+<h1>Temperature Converter</h1>
+
+<form action="/temperature" method="post">
+    City: <input type="text" name="city" required> <br><br>
+    Temperature: <input type="number" name="value" step="any" required> <br><br>
+    Convert from:
+    <input type="radio" name="unit" value="C" checked> Celsius
+    <input type="radio" name="unit" value="F"> Fahrenheit
+    <br><br>
+    <button type="submit">Convert</button>
+</form>
+
+<div th:if="${weather != null}">
+    <h2>Result</h2>
+    <p>City: <span th:text="${reading.city}"></span></p>
+    <p>Celsius: <span th:text="${celsius}"></span></p>
+    <p>Fahrenheit: <span th:text="${fahrenheit}"></span></p>
+    <p>Kelvin: <span th:text="${kelvin}"></span></p>
+    <p>Weather: <span th:text="${weather}"></span></p>
+</div>
+
+<p><a href="/practice">Back</a></p>
+</body>
+</html>

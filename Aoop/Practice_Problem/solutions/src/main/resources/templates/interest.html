@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Bank Interest Calculator</title></head>
+<body>
+
+<h1>Bank Interest Calculator</h1>
+
+<form action="/interest" method="post">
+    Account Holder: <input type="text" name="holder" required> <br><br>
+    Principal Amount: <input type="number" name="principal" step="any" required> <br><br>
+    Interest Rate (%): <input type="number" name="rate" step="any" required> <br><br>
+    Time (years): <input type="number" name="years" step="any" required> <br><br>
+    <button type="submit">Calculate</button>
+</form>
+
+<div th:if="${total != null}">
+    <h2>Result</h2>
+    <p>Account Holder: <span th:text="${account.holder}"></span></p>
+    <p>Principal: <span th:text="${account.principal}"></span></p>
+    <p>Interest: <span th:text="${interest}"></span></p>
+    <p>Total Amount: <span th:text="${total}"></span></p>
+</div>
+
+<p><a href="/practice">Back</a></p>
+</body>
+</html>

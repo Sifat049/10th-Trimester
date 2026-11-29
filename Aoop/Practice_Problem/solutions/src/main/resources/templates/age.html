@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Age Calculator</title></head>
+<body>
+
+<h1>Age Calculator</h1>
+
+<form action="/age" method="post">
+    Name: <input type="text" name="name" required> <br><br>
+    Date of Birth: <input type="date" name="dob" required> <br><br>
+    <button type="submit">Find Age</button>
+</form>
+
+<p th:if="${error != null}" th:text="${error}" style="color:red"></p>
+
+<div th:if="${age != null}">
+    <h2>Result</h2>
+    <p>Name: <span th:text="${person.name}"></span></p>
+    <p>Age: <span th:text="${age.years}"></span> years
+            <span th:text="${age.months}"></span> months
+            <span th:text="${age.days}"></span> days</p>
+    <p>Born on (day of week): <span th:text="${dayOfWeek}"></span></p>
+    <p>Days until next birthday: <span th:text="${daysToBirthday}"></span></p>
+    <p>Is it a leap year birth? <span th:text="${leap}"></span></p>
+</div>
+
+<p><a href="/practice">Back</a></p>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+
+
+<body>
+
+
+<h1>Student Result</h1>
+
+
+<p>
+    Name:
+    <span th:text="${student.name}">
+</span>
+</p>
+
+
+<p>
+    ID:
+    <span th:text="${student.id}">
+</span>
+</p>
+
+
+<p>
+    CGPA:
+    <span th:text="${student.cgpa}">
+</span>
+</p>
+
+
+<p>
+    Status:
+    <span th:text="${grade}">
+</span>
+</p>
+
+<p>
+    University:
+    <span th:text="${university}">
+</span>
+</p>
+
+<a href="/index">
+    <button type="button">Back</button>
+</a>
+
+</body>
+
+</html>
