@@ -5,7 +5,7 @@ Course work, projects, and practice files from my 10th trimester at United Inter
 ## Contents
 
 | Folder | What's inside |
-|---|---|
+|---|---| 
 | [Aoop](./Aoop) | Advanced Object Oriented Programming course work and project |
 | [Machine Learning](./Machine%20Learning) | Machine Learning course work and project |
 | [PMG](./PMG) | Project Management course work and presentations |
