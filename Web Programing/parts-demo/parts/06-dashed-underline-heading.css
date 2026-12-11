@@ -1,0 +1,7 @@
+/* Dashed underline heading  (251 Q1) */
+.head {font-size:26px; font-weight:bold}
+.dash {
+  text-decoration:underline dashed;   /* khondito dari */
+  text-decoration-color:#ff4419;      /* dari-r rong */
+  text-underline-offset:6px;          /* text theke dari-r doori */
+}

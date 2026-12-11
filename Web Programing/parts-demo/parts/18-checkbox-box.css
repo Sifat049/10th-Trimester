@@ -1,0 +1,6 @@
+/* Checkbox box (permission)  (26 Q1) */
+.perm {
+  display:inline-block;
+  border:1px solid #ccc;       /* checkbox-ke box-er bhetore dhoray */
+  padding:10px 14px; border-radius:6px;
+}

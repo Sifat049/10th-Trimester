@@ -1,0 +1,8 @@
+/* Quote panel (nil bam panel)  (251 Q2) */
+.qp {width:300px; padding:24px; background:#0976a7; color:#fff}
+.q {font-size:20px; font-style:italic; margin-bottom:20px}
+.who {display:flex; align-items:center; gap:12px;
+  font-size:13px}                      /* avatar + naam pashapashi */
+.av {width:44px; height:44px; border-radius:50%;
+  background:#fff; color:#0976a7; font-weight:bold;
+  display:flex; justify-content:center; align-items:center}

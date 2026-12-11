@@ -1,0 +1,8 @@
+/* Moddher card uchu (Pro)  (practice C Q1) */
+.card {padding:20px; background:#fff; border-radius:10px;
+  width:160px; text-align:center}
+.pro {
+  border:3px solid #f97316;               /* gorur kinar */
+  box-shadow:0 8px 24px rgba(0,0,0,.2);   /* norom chhaya (blur boro) */
+  transform:scale(1.05);                  /* 5% boro/uchu dekhay */
+}

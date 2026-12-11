@@ -1,0 +1,12 @@
+/* Form (2 field pashapashi)  (251 Q2, CareWell) */
+.row {display:flex; gap:12px}     /* duita field pashapashi */
+.field {flex:1}                   /* soman width */
+label {display:block;             /* input-er upore alada line */
+  font-size:13px; margin-bottom:4px}
+input, textarea {
+  width:100%; padding:10px;
+  border:1px solid #ccc; border-radius:6px;
+  background:#eff1f3; margin-bottom:12px;
+}
+input {height:38px}
+textarea {height:70px}

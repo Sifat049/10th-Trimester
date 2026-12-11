@@ -1,0 +1,7 @@
+/* Link (rongin, underline nai)  (253 Q1, 251 Q2) */
+.lk {
+  color:#1d78f0;
+  text-decoration:none;      /* underline tule dey */
+  font-weight:bold;
+  cursor:pointer;
+}

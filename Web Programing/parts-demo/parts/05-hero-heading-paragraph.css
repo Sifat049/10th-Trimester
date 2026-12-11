@@ -1,0 +1,12 @@
+/* Hero heading + paragraph (duita line)  (253 Q1, 251 Q1) */
+.hero {padding:24px}
+.title {
+  font-size:36px; font-weight:800;
+  color:#0f2a4a; line-height:1.2;  /* line-er gap */
+  width:480px;       /* line bhangar jonno: chhoto = niche namey */
+}
+.green {color:#10b981}   /* span: shudhu ei ongsho green */
+.sub {
+  width:420px; font-size:15px;
+  color:#6b7280; line-height:1.6; margin-top:14px;
+}

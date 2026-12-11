@@ -1,0 +1,11 @@
+/* Progress bar (80%, 7/10)  (2/8 mid-e, 253 Q2) */
+.sl {font-size:12px; margin-bottom:6px}
+.bar {                       /* track (dhushor) */
+  height:8px;                /* na dile bar dekha jay na */
+  background:#e5e7eb; border-radius:5px;
+}
+.fill {                      /* rongin ongsho */
+  width:75%;                 /* % = koto bhora (7/10 = 70%) */
+  height:100%;               /* track-er pura height */
+  background:#3b82f6; border-radius:5px;
+}

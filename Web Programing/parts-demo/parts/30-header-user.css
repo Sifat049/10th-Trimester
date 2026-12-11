@@ -1,0 +1,12 @@
+/* Header user (naam + avatar)  (253 Q2) */
+.user {display:flex; align-items:center; gap:10px}   /* naam + avatar pashapashi */
+.admin {
+  display:flex; flex-direction:column;   /* naam upore, role niche */
+  font-size:13px;
+}
+.ad {color:#918f8c}                      /* role halka rong */
+.js {
+  width:44px; height:44px; border-radius:50%;
+  background:#536FFE; color:#fff; font-weight:bold;
+  display:flex; justify-content:center; align-items:center;
+}

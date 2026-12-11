@@ -1,0 +1,13 @@
+/* Sidebar-e notice card  (252 Q2, CareWell) */
+.side {width:220px; padding:16px;
+  background:linear-gradient(#99f6e4,#c7d2fe)}
+.cat {
+  background:rgba(255,255,255,.7);   /* halka shada item */
+  padding:9px 12px; border-radius:6px; margin-bottom:8px;
+}
+.notice {                            /* sidebar-er bhetore shada card */
+  background:#fff; padding:14px; border-radius:8px;
+  margin-top:14px; font-size:12px;
+}
+.btn {display:inline-block; margin-top:8px; padding:6px 12px;
+  background:#0d9488; color:#fff; border-radius:4px}

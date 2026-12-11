@@ -1,0 +1,9 @@
+/* Revenue card (Last Week niche)  (253 Q2) */
+.rev {
+  width:220px; height:180px; padding:20px;
+  background:#fff; border-radius:12px;
+  display:flex; flex-direction:column;
+  justify-content:space-between;   /* ekta upore, ekta ekdom niche */
+}
+.rl {font-size:14px; color:#555}
+.rn {font-size:28px; font-weight:bold; margin-top:8px}

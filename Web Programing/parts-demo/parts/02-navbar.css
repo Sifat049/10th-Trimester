@@ -1,0 +1,13 @@
+/* Navbar (logo | menu | button)  (7/8 mid-e) */
+.nav {
+  display:flex;                    /* tin ta pashapashi */
+  justify-content:space-between;   /* bam, majh, daan e chhorano */
+  align-items:center;              /* upor-niche majhkhane */
+  padding:14px 30px;               /* bhetore fak */
+  background:#1a237e;
+}
+.logo {color:#fff; font-size:22px; font-weight:bold}
+.menu {display:flex; gap:20px}     /* link gulor majhe fak */
+.menu a {color:#fff}
+.btn {background:#ff4419; color:#fff;
+  padding:8px 18px; border-radius:4px}

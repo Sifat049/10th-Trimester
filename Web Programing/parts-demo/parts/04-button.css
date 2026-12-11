@@ -1,0 +1,15 @@
+/* Button (solid / outline / full)  (shob mid-e) */
+.btn {
+  display:inline-block;      /* padding kaj korbe */
+  padding:10px 22px;
+  border-radius:6px;         /* kona gol */
+  text-align:center;
+  font-weight:bold;
+}
+.solid {background:#f97316; color:#fff}      /* bhora */
+.outline {                                   /* shudhu kinar */
+  border:2px solid #f97316; color:#f97316;
+  background:#fff;
+}
+.full {display:block; width:100%;            /* pura width */
+  background:#4f46e5; color:#fff; margin-top:8px}

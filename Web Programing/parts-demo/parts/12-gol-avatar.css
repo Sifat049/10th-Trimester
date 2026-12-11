@@ -1,0 +1,9 @@
+/* Gol avatar  (253 Q2, Connectly) */
+.av {
+  width:60px; height:60px;      /* soman na hole oval hoy */
+  border-radius:50%;            /* gol */
+  background:linear-gradient(135deg,#db2777,#f97316);
+  color:#fff; font-weight:bold; font-size:20px;
+  display:flex; justify-content:center;  /* text majhkhane */
+  align-items:center;
+}

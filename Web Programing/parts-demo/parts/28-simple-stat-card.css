@@ -1,0 +1,7 @@
+/* Simple stat card (label + number)  (253 Q2) */
+.sc {
+  width:220px; padding:20px;
+  background:#fff; border-radius:12px;   /* shada card, gol kona */
+}
+.sl {font-size:14px; color:#555}          /* chhoto halka label */
+.sn {font-size:28px; font-weight:bold; margin-top:8px}   /* boro number */

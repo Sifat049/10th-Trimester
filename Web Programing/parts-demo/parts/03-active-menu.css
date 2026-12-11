@@ -1,0 +1,9 @@
+/* Active menu (underline)  (26 Q1, FIT-LOG) */
+.menu {display:flex; gap:20px; padding:14px;
+  background:#064e3b}
+.menu a {color:#fff}               /* shob link shada */
+.active {                          /* ekta-i link alada */
+  color:#fbbf24;                   /* rong */
+  border-bottom:3px solid #fbbf24; /* niche dari = underline */
+  padding-bottom:4px;              /* text ar dari-r majhe fak */
+}

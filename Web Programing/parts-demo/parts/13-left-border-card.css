@@ -1,0 +1,8 @@
+/* Left-border card  (26 Q2, Connectly) */
+.job {
+  padding:16px; background:#fff; border-radius:6px;
+  border-left:5px solid #db2777;      /* bam-e rongin dag */
+  box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+.jt {font-weight:bold}
+.js {color:#6b7280; font-size:13px; margin-top:4px}

@@ -1,0 +1,7 @@
+/* Table  (252 Q2, CareWell) */
+table {
+  width:100%;
+  border-collapse:collapse;       /* kinar jure ek kore dey */
+}
+th {background:#0d9488; color:#fff; text-align:left}
+th, td {padding:10px; border-bottom:1px solid #ddd}

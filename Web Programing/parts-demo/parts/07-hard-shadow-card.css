@@ -1,0 +1,11 @@
+/* Hard-shadow card (251 Q1)  (251 Q1) */
+.card {
+  width:220px; padding:20px; background:#fff;
+  border:3px solid #000;            /* mota kalo kinar */
+  border-radius:8px;
+  box-shadow:8px 8px 0 #000;        /* x y blur(0=shokto) rong */
+}
+.pn {font-weight:bold; color:#4358b8}   /* plan-er naam */
+.price {font-size:28px; font-weight:bold; margin:8px 0 14px}
+.btn {background:#1d78f0; color:#fff; padding:10px;
+  text-align:center; border-radius:4px; font-size:13px}

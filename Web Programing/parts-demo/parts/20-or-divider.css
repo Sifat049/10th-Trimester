@@ -1,0 +1,9 @@
+/* "OR" divider  (251 Q2) */
+.or {
+  display:flex; align-items:center; gap:10px; color:#888;
+}
+.or::before, .or::after {   /* text-er duidike 2 ta dari */
+  content:"";               /* ::before/::after-e content lagbei */
+  flex:1;                   /* baki jayga nebe */
+  height:1px; background:#ccc;
+}

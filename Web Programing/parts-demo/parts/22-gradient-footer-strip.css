@@ -1,0 +1,8 @@
+/* Gradient footer / strip  (252 Q2, FitZone) */
+.foot {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:14px 20px; color:#fff; border-radius:8px;
+  background:linear-gradient(to right,#f97316,#ef4444); /* bam theke daan */
+}
+.btn {background:#fff; color:#ef4444; padding:8px 16px;
+  border-radius:4px; font-weight:bold}

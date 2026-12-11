@@ -1,0 +1,12 @@
+/* Stat card + badge (gradient)  (252 Q1, 26 Q1, EDU Panel) */
+.stat {
+  width:200px; padding:20px; color:#fff;
+  border-radius:10px;
+  background:linear-gradient(135deg,#1975d1,#42a5f5);
+  /* 135deg = upor-bam theke niche-daan; duita rong */
+}
+.badge {
+  display:inline-block;          /* span-e padding-er jonno */
+  padding:4px 10px; border-radius:12px; font-size:12px;
+  background:rgba(255,255,255,.25);  /* achchoto shada */
+}
