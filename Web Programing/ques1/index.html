@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shob Part: HTML + CSS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="pg-title">Shob Part: HTML + CSS</h1>
+  <div class="pg-hint">Shudhu 2 ta file: index.html + style.css. Protita part-er niche "Code dekho" click korle prefix chhara clean code paba. CSS-er protita line-er pashe comment ache.</div>
+
+  <div class="pg-part">
+    <div class="pg-head"><span>1. Logo (duita rong)</span><span class="pg-where">251 Q1, Core-Tech, Connectly</span></div>
+    <div class="pg-demo p1">
+<div style="background:#1a237e;padding:14px"><div class="logo">Core<span class="t">-Tech</span></div></div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div style=&quot;background:#1a237e;padding:14px&quot;&gt;&lt;div class=&quot;logo&quot;&gt;Core&lt;span class=&quot;t&quot;&gt;-Tech&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</pre>
+        <pre>.logo {
+  font-size:22px;        /* lekhar size */
+  font-weight:bold;      /* bold. (font: bold bhul!) */
+  color:#fff;            /* &quot;Core&quot; er rong */
+}
+.t {color:#4fc3f7}       /* shudhu span-er ongsho-r alada rong */</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>2. Navbar (logo | menu | button)</span><span class="pg-where">7/8 mid-e</span></div>
+    <div class="pg-demo p2">
+<div class="nav">
+  <div class="logo">UIU</div>
+  <div class="menu">
+    <a>Home</a><a>Jobs</a><a>Contact</a>
+  </div>
+  <div class="btn">Sign Up</div>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;nav&quot;&gt;
+  &lt;div class=&quot;logo&quot;&gt;UIU&lt;/div&gt;
+  &lt;div class=&quot;menu&quot;&gt;
+    &lt;a&gt;Home&lt;/a&gt;&lt;a&gt;Jobs&lt;/a&gt;&lt;a&gt;Contact&lt;/a&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;btn&quot;&gt;Sign Up&lt;/div&gt;
+&lt;/div&gt;</pre>
+        <pre>.nav {
+  display:flex;                    /* tin ta pashapashi */
+  justify-content:space-between;   /* bam, majh, daan e chhorano */
+  align-items:center;              /* upor-niche majhkhane */
+  padding:14px 30px;               /* bhetore fak */
+  background:#1a237e;
+}
+.logo {color:#fff; font-size:22px; font-weight:bold}
+.menu {display:flex; gap:20px}     /* link gulor majhe fak */
+.menu a {color:#fff}
+.btn {background:#ff4419; color:#fff;
+  padding:8px 18px; border-radius:4px}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>3. Active menu (underline)</span><span class="pg-where">26 Q1, FIT-LOG</span></div>
+    <div class="pg-demo p3">
+<div class="menu">
+  <a class="active">OVERVIEW</a>
+  <a>USERS</a><a>SETTINGS</a>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;menu&quot;&gt;
+  &lt;a class=&quot;active&quot;&gt;OVERVIEW&lt;/a&gt;
+  &lt;a&gt;USERS&lt;/a&gt;&lt;a&gt;SETTINGS&lt;/a&gt;
+&lt;/div&gt;</pre>
+        <pre>.menu {display:flex; gap:20px; padding:14px;
+  background:#064e3b}
+.menu a {color:#fff}               /* shob link shada */
+.active {                          /* ekta-i link alada */
+  color:#fbbf24;                   /* rong */
+  border-bottom:3px solid #fbbf24; /* niche dari = underline */
+  padding-bottom:4px;              /* text ar dari-r majhe fak */
+}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>4. Button (solid / outline / full)</span><span class="pg-where">shob mid-e</span></div>
+    <div class="pg-demo p4">
+<div class="btn solid">Join Now</div>
+<div class="btn outline">Choose</div>
+<div class="btn full">Register</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;btn solid&quot;&gt;Join Now&lt;/div&gt;
+&lt;div class=&quot;btn outline&quot;&gt;Choose&lt;/div&gt;
+&lt;div class=&quot;btn full&quot;&gt;Register&lt;/div&gt;</pre>
+        <pre>.btn {
+  display:inline-block;      /* padding kaj korbe */
+  padding:10px 22px;
+  border-radius:6px;         /* kona gol */
+  text-align:center;
+  font-weight:bold;
+}
+.solid {background:#f97316; color:#fff}      /* bhora */
+.outline {                                   /* shudhu kinar */
+  border:2px solid #f97316; color:#f97316;
+  background:#fff;
+}
+.full {display:block; width:100%;            /* pura width */
+  background:#4f46e5; color:#fff; margin-top:8px}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>5. Hero heading + paragraph (duita line)</span><span class="pg-where">253 Q1, 251 Q1</span></div>
+    <div class="pg-demo p5">
+<div class="hero">
+  <div class="title">Find A
+    <span class="green">Perfect Flat</span>
+    for Teachers and Students</div>
+  <div class="sub">Amazing flats for teachers and
+    students built with care.</div>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;hero&quot;&gt;
+  &lt;div class=&quot;title&quot;&gt;Find A
+    &lt;span class=&quot;green&quot;&gt;Perfect Flat&lt;/span&gt;
+    for Teachers and Students&lt;/div&gt;
+  &lt;div class=&quot;sub&quot;&gt;Amazing flats for teachers and
+    students built with care.&lt;/div&gt;
+&lt;/div&gt;</pre>
+        <pre>.hero {padding:24px}
+.title {
+  font-size:36px; font-weight:800;
+  color:#0f2a4a; line-height:1.2;  /* line-er gap */
+  width:480px;       /* line bhangar jonno: chhoto = niche namey */
+}
+.green {color:#10b981}   /* span: shudhu ei ongsho green */
+.sub {
+  width:420px; font-size:15px;
+  color:#6b7280; line-height:1.6; margin-top:14px;
+}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>6. Dashed underline heading</span><span class="pg-where">251 Q1</span></div>
+    <div class="pg-demo p6">
+<div class="head">Free Websites, <span class="dash">Done Right.</span></div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;head&quot;&gt;Free Websites, &lt;span class=&quot;dash&quot;&gt;Done Right.&lt;/span&gt;&lt;/div&gt;</pre>
+        <pre>.head {font-size:26px; font-weight:bold}
+.dash {
+  text-decoration:underline dashed;   /* khondito dari */
+  text-decoration-color:#ff4419;      /* dari-r rong */
+  text-underline-offset:6px;          /* text theke dari-r doori */
+}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>7. Hard-shadow card (251 Q1)</span><span class="pg-where">251 Q1</span></div>
+    <div class="pg-demo p7">
+<div class="card">
+  <div class="pn">Free Website</div>
+  <div class="price">$0 and up</div>
+  <div class="btn">START FOR FREE</div>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;card&quot;&gt;
+  &lt;div class=&quot;pn&quot;&gt;Free Website&lt;/div&gt;
+  &lt;div class=&quot;price&quot;&gt;$0 and up&lt;/div&gt;
+  &lt;div class=&quot;btn&quot;&gt;START FOR FREE&lt;/div&gt;
+&lt;/div&gt;</pre>
+        <pre>.card {
+  width:220px; padding:20px; background:#fff;
+  border:3px solid #000;            /* mota kalo kinar */
+  border-radius:8px;
+  box-shadow:8px 8px 0 #000;        /* x y blur(0=shokto) rong */
+}
+.pn {font-weight:bold; color:#4358b8}   /* plan-er naam */
+.price {font-size:28px; font-weight:bold; margin:8px 0 14px}
+.btn {background:#1d78f0; color:#fff; padding:10px;
+  text-align:center; border-radius:4px; font-size:13px}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>8. Moddher card uchu (Pro)</span><span class="pg-where">practice C Q1</span></div>
+    <div class="pg-demo p8">
+<div class="card pro">Pro $45</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;card pro&quot;&gt;Pro $45&lt;/div&gt;</pre>
+        <pre>.card {padding:20px; background:#fff; border-radius:10px;
+  width:160px; text-align:center}
+.pro {
+  border:3px solid #f97316;               /* gorur kinar */
+  box-shadow:0 8px 24px rgba(0,0,0,.2);   /* norom chhaya (blur boro) */
+  transform:scale(1.05);                  /* 5% boro/uchu dekhay */
+}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>9. Stat card + badge (gradient)</span><span class="pg-where">252 Q1, 26 Q1, EDU Panel</span></div>
+    <div class="pg-demo p9">
+<div class="stat">
+  <div>Total Users</div>
+  <h2>12,450</h2>
+  <span class="badge">+12%</span>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;stat&quot;&gt;
+  &lt;div&gt;Total Users&lt;/div&gt;
+  &lt;h2&gt;12,450&lt;/h2&gt;
+  &lt;span class=&quot;badge&quot;&gt;+12%&lt;/span&gt;
+&lt;/div&gt;</pre>
+        <pre>.stat {
+  width:200px; padding:20px; color:#fff;
+  border-radius:10px;
+  background:linear-gradient(135deg,#1975d1,#42a5f5);
+  /* 135deg = upor-bam theke niche-daan; duita rong */
+}
+.badge {
+  display:inline-block;          /* span-e padding-er jonno */
+  padding:4px 10px; border-radius:12px; font-size:12px;
+  background:rgba(255,255,255,.25);  /* achchoto shada */
+}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>10. Pill / tag</span><span class="pg-where">3/8 mid-e</span></div>
+    <div class="pg-demo p10">
+<span class="tag blue">Tech</span> <span class="tag green">Sports</span>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;span class=&quot;tag blue&quot;&gt;Tech&lt;/span&gt; &lt;span class=&quot;tag green&quot;&gt;Sports&lt;/span&gt;</pre>
+        <pre>.tag {
+  display:inline-block;      /* span-e padding kaj korar jonno */
+  padding:4px 12px;
+  border-radius:20px;        /* 20px = pill, 50% = gol */
+  font-size:12px; font-weight:bold;
+}
+.blue  {background:#dbeafe; color:#1e40af}  /* halka bg + gadho text */
+.green {background:#dcfce7; color:#166534}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>11. Progress bar (80%, 7/10)</span><span class="pg-where">2/8 mid-e, 253 Q2</span></div>
+    <div class="pg-demo p11">
+<div class="sl">Seats filled: 75%</div>
+<div class="bar">
+  <div class="fill"></div>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;sl&quot;&gt;Seats filled: 75%&lt;/div&gt;
+&lt;div class=&quot;bar&quot;&gt;
+  &lt;div class=&quot;fill&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;</pre>
+        <pre>.sl {font-size:12px; margin-bottom:6px}
+.bar {                       /* track (dhushor) */
+  height:8px;                /* na dile bar dekha jay na */
+  background:#e5e7eb; border-radius:5px;
+}
+.fill {                      /* rongin ongsho */
+  width:75%;                 /* % = koto bhora (7/10 = 70%) */
+  height:100%;               /* track-er pura height */
+  background:#3b82f6; border-radius:5px;
+}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>12. Gol avatar</span><span class="pg-where">253 Q2, Connectly</span></div>
+    <div class="pg-demo p12">
+<div class="av">AR</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;av&quot;&gt;AR&lt;/div&gt;</pre>
+        <pre>.av {
+  width:60px; height:60px;      /* soman na hole oval hoy */
+  border-radius:50%;            /* gol */
+  background:linear-gradient(135deg,#db2777,#f97316);
+  color:#fff; font-weight:bold; font-size:20px;
+  display:flex; justify-content:center;  /* text majhkhane */
+  align-items:center;
+}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>13. Left-border card</span><span class="pg-where">26 Q2, Connectly</span></div>
+    <div class="pg-demo p13">
+<div class="job">
+  <div class="jt">Frontend Intern</div>
+  <div class="js">UIU Tech Lab</div>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;job&quot;&gt;
+  &lt;div class=&quot;jt&quot;&gt;Frontend Intern&lt;/div&gt;
+  &lt;div class=&quot;js&quot;&gt;UIU Tech Lab&lt;/div&gt;
+&lt;/div&gt;</pre>
+        <pre>.job {
+  padding:16px; background:#fff; border-radius:6px;
+  border-left:5px solid #db2777;      /* bam-e rongin dag */
+  box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+.jt {font-weight:bold}
+.js {color:#6b7280; font-size:13px; margin-top:4px}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>14. Sidebar (gradient + menu)</span><span class="pg-where">252 Q2, EDU Panel</span></div>
+    <div class="pg-demo p14">
+<div class="side">
+  <div class="stitle">EDU PANEL</div>
+  <div class="menu">
+    <span class="on">Dashboard</span>
+    <span>My Courses</span>
+    <span>Results</span>
+  </div>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;side&quot;&gt;
+  &lt;div class=&quot;stitle&quot;&gt;EDU PANEL&lt;/div&gt;
+  &lt;div class=&quot;menu&quot;&gt;
+    &lt;span class=&quot;on&quot;&gt;Dashboard&lt;/span&gt;
+    &lt;span&gt;My Courses&lt;/span&gt;
+    &lt;span&gt;Results&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+        <pre>.side {
+  width:200px; padding:20px;
+  color:#fff;
+  background:linear-gradient(#0f172a,#1e40af);  /* upor theke niche */
+}
+.stitle {font-weight:bold; margin-bottom:16px}
+.menu {
+  display:flex; flex-direction:column;   /* upor-niche sajano */
+  gap:6px;
+}
+.menu span {padding:10px 12px; border-radius:6px}
+.on {background:rgba(255,255,255,.2)}    /* active item */</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>15. Sidebar-e notice card</span><span class="pg-where">252 Q2, CareWell</span></div>
+    <div class="pg-demo p15">
+<div class="side">
+  <div class="cat">Cardiology</div>
+  <div class="cat">Neurology</div>
+  <div class="notice">
+    <b>Visiting Hours</b>
+    <p>Daily 4 PM to 8 PM</p>
+    <div class="btn">View Rules</div>
+  </div>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;side&quot;&gt;
+  &lt;div class=&quot;cat&quot;&gt;Cardiology&lt;/div&gt;
+  &lt;div class=&quot;cat&quot;&gt;Neurology&lt;/div&gt;
+  &lt;div class=&quot;notice&quot;&gt;
+    &lt;b&gt;Visiting Hours&lt;/b&gt;
+    &lt;p&gt;Daily 4 PM to 8 PM&lt;/p&gt;
+    &lt;div class=&quot;btn&quot;&gt;View Rules&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+        <pre>.side {width:220px; padding:16px;
+  background:linear-gradient(#99f6e4,#c7d2fe)}
+.cat {
+  background:rgba(255,255,255,.7);   /* halka shada item */
+  padding:9px 12px; border-radius:6px; margin-bottom:8px;
+}
+.notice {                            /* sidebar-er bhetore shada card */
+  background:#fff; padding:14px; border-radius:8px;
+  margin-top:14px; font-size:12px;
+}
+.btn {display:inline-block; margin-top:8px; padding:6px 12px;
+  background:#0d9488; color:#fff; border-radius:4px}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>16. Form (2 field pashapashi)</span><span class="pg-where">251 Q2, CareWell</span></div>
+    <div class="pg-demo p16">
+<div class="row">
+  <div class="field"><label>Name</label>
+    <input type="text"></div>
+  <div class="field"><label>Phone</label>
+    <input type="text"></div>
+</div>
+<label>Message</label>
+<textarea></textarea>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;row&quot;&gt;
+  &lt;div class=&quot;field&quot;&gt;&lt;label&gt;Name&lt;/label&gt;
+    &lt;input type=&quot;text&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;field&quot;&gt;&lt;label&gt;Phone&lt;/label&gt;
+    &lt;input type=&quot;text&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;label&gt;Message&lt;/label&gt;
+&lt;textarea&gt;&lt;/textarea&gt;</pre>
+        <pre>.row {display:flex; gap:12px}     /* duita field pashapashi */
+.field {flex:1}                   /* soman width */
+label {display:block;             /* input-er upore alada line */
+  font-size:13px; margin-bottom:4px}
+input, textarea {
+  width:100%; padding:10px;
+  border:1px solid #ccc; border-radius:6px;
+  background:#eff1f3; margin-bottom:12px;
+}
+input {height:38px}
+textarea {height:70px}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>17. Select + password + button</span><span class="pg-where">251 Q2</span></div>
+    <div class="pg-demo p17">
+<select><option>Cardiology</option></select>
+<input type="password" placeholder="Password">
+<div class="btn">SIGN IN</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;select&gt;&lt;option&gt;Cardiology&lt;/option&gt;&lt;/select&gt;
+&lt;input type=&quot;password&quot; placeholder=&quot;Password&quot;&gt;
+&lt;div class=&quot;btn&quot;&gt;SIGN IN&lt;/div&gt;</pre>
+        <pre>select, input {
+  width:100%; height:38px; padding:0 10px;
+  border:1px solid #ccc; border-radius:6px;
+  background:#eff1f3; margin-bottom:12px;
+}
+/* password-e type=&quot;password&quot; lagbe (dot dekhay) */
+.btn {background:#e90606; color:#fff; padding:11px;
+  text-align:center; border-radius:6px; font-weight:bold}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>18. Checkbox box (permission)</span><span class="pg-where">26 Q1</span></div>
+    <div class="pg-demo p18">
+<div class="perm">
+  <input type="checkbox"> Read
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;perm&quot;&gt;
+  &lt;input type=&quot;checkbox&quot;&gt; Read
+&lt;/div&gt;</pre>
+        <pre>.perm {
+  display:inline-block;
+  border:1px solid #ccc;       /* checkbox-ke box-er bhetore dhoray */
+  padding:10px 14px; border-radius:6px;
+}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>19. Social button (full + 2 pashapashi)</span><span class="pg-where">251 Q2</span></div>
+    <div class="pg-demo p19">
+<div class="sb">Continue with Google</div>
+<div class="two">
+  <div class="sb">Apple</div>
+  <div class="sb">Facebook</div>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;sb&quot;&gt;Continue with Google&lt;/div&gt;
+&lt;div class=&quot;two&quot;&gt;
+  &lt;div class=&quot;sb&quot;&gt;Apple&lt;/div&gt;
+  &lt;div class=&quot;sb&quot;&gt;Facebook&lt;/div&gt;
+&lt;/div&gt;</pre>
+        <pre>.sb {
+  flex:1;                          /* two-er bhetore soman */
+  padding:10px; text-align:center;
+  border:1px solid #ccc; border-radius:6px; background:#fff;
+}
+.two {display:flex; gap:10px; margin-top:10px}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>20. &quot;OR&quot; divider</span><span class="pg-where">251 Q2</span></div>
+    <div class="pg-demo p20">
+<div class="or">OR</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;or&quot;&gt;OR&lt;/div&gt;</pre>
+        <pre>.or {
+  display:flex; align-items:center; gap:10px; color:#888;
+}
+.or::before, .or::after {   /* text-er duidike 2 ta dari */
+  content:&quot;&quot;;               /* ::before/::after-e content lagbei */
+  flex:1;                   /* baki jayga nebe */
+  height:1px; background:#ccc;
+}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>21. Table</span><span class="pg-where">252 Q2, CareWell</span></div>
+    <div class="pg-demo p21">
+<table>
+  <tr><th>Doctor</th><th>Time</th></tr>
+  <tr><td>Dr. Karim</td><td>10:00</td></tr>
+</table>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Doctor&lt;/th&gt;&lt;th&gt;Time&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Dr. Karim&lt;/td&gt;&lt;td&gt;10:00&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</pre>
+        <pre>table {
+  width:100%;
+  border-collapse:collapse;       /* kinar jure ek kore dey */
+}
+th {background:#0d9488; color:#fff; text-align:left}
+th, td {padding:10px; border-bottom:1px solid #ddd}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>22. Gradient footer / strip</span><span class="pg-where">252 Q2, FitZone</span></div>
+    <div class="pg-demo p22">
+<div class="foot">&copy; 2026 UIU <span class="btn">Claim Offer</span></div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;foot&quot;&gt;&amp;copy; 2026 UIU &lt;span class=&quot;btn&quot;&gt;Claim Offer&lt;/span&gt;&lt;/div&gt;</pre>
+        <pre>.foot {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:14px 20px; color:#fff; border-radius:8px;
+  background:linear-gradient(to right,#f97316,#ef4444); /* bam theke daan */
+}
+.btn {background:#fff; color:#ef4444; padding:8px 16px;
+  border-radius:4px; font-weight:bold}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>23. Quote panel (nil bam panel)</span><span class="pg-where">251 Q2</span></div>
+    <div class="pg-demo p23">
+<div class="qp">
+  <div class="q">"Great course!"</div>
+  <div class="who">
+    <div class="av">ND</div>
+    <div><b>Niassoh Dihan</b><br>Assistant Professor</div>
+  </div>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;qp&quot;&gt;
+  &lt;div class=&quot;q&quot;&gt;&quot;Great course!&quot;&lt;/div&gt;
+  &lt;div class=&quot;who&quot;&gt;
+    &lt;div class=&quot;av&quot;&gt;ND&lt;/div&gt;
+    &lt;div&gt;&lt;b&gt;Niassoh Dihan&lt;/b&gt;&lt;br&gt;Assistant Professor&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+        <pre>.qp {width:300px; padding:24px; background:#0976a7; color:#fff}
+.q {font-size:20px; font-style:italic; margin-bottom:20px}
+.who {display:flex; align-items:center; gap:12px;
+  font-size:13px}                      /* avatar + naam pashapashi */
+.av {width:44px; height:44px; border-radius:50%;
+  background:#fff; color:#0976a7; font-weight:bold;
+  display:flex; justify-content:center; align-items:center}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>24. Profile stat row (dari diye)</span><span class="pg-where">Connectly</span></div>
+    <div class="pg-demo p24">
+<div class="qq">
+  <div class="q"><div class="num">128</div><div class="lbl">Posts</div></div>
+  <div class="q"><div class="num">3.2k</div><div class="lbl">Followers</div></div>
+  <div class="q"><div class="num">180</div><div class="lbl">Following</div></div>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;qq&quot;&gt;
+  &lt;div class=&quot;q&quot;&gt;&lt;div class=&quot;num&quot;&gt;128&lt;/div&gt;&lt;div class=&quot;lbl&quot;&gt;Posts&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;q&quot;&gt;&lt;div class=&quot;num&quot;&gt;3.2k&lt;/div&gt;&lt;div class=&quot;lbl&quot;&gt;Followers&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;q&quot;&gt;&lt;div class=&quot;num&quot;&gt;180&lt;/div&gt;&lt;div class=&quot;lbl&quot;&gt;Following&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;</pre>
+        <pre>.qq {display:flex; text-align:center}
+.q {
+  flex:1;                       /* 3 ta soman */
+  border-left:1px solid #ddd;   /* bam-e dari */
+}
+.q:first-child {border-left:none}   /* prothomta-e dari nai */
+.num {font-size:20px; font-weight:bold}
+.lbl {font-size:13px; color:#6b7280}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>25. Course row (naam | pill | bar | %)</span><span class="pg-where">EDU Panel</span></div>
+    <div class="pg-demo p25">
+<div class="web">
+  <div class="name">Web Programming</div>
+  <span class="w">Lecture</span>
+  <div class="bar"><div class="fill"></div></div>
+  <div class="pv">80%</div>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;web&quot;&gt;
+  &lt;div class=&quot;name&quot;&gt;Web Programming&lt;/div&gt;
+  &lt;span class=&quot;w&quot;&gt;Lecture&lt;/span&gt;
+  &lt;div class=&quot;bar&quot;&gt;&lt;div class=&quot;fill&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;pv&quot;&gt;80%&lt;/div&gt;
+&lt;/div&gt;</pre>
+        <pre>.web {
+  display:flex; align-items:center; gap:14px;
+  padding:12px 0; border-bottom:1px solid #eee;  /* row-er dari */
+}
+.name {width:130px; font-weight:bold}     /* soman jayga */
+.w {display:inline-block; padding:4px 12px; border-radius:20px;
+  background:#ede9fe; color:#5b21b6; font-size:12px}
+.bar {flex:1; height:8px; background:#e5e7eb; border-radius:5px}
+.fill {width:80%; height:100%; background:#7c3aed; border-radius:5px}
+.pv {width:36px; text-align:right; font-size:12px}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>26. Search box (pill input)</span><span class="pg-where">EDU Panel</span></div>
+    <div class="pg-demo p26">
+<div style="background:#f1f5f9;padding:16px"><input class="s" type="text" placeholder="Search courses..."></div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div style=&quot;background:#f1f5f9;padding:16px&quot;&gt;&lt;input class=&quot;s&quot; type=&quot;text&quot; placeholder=&quot;Search courses...&quot;&gt;&lt;/div&gt;</pre>
+        <pre>.s {
+  padding:10px 18px;
+  border:none;               /* kalo border bad */
+  border-radius:20px;        /* pill */
+  background:#fff;
+  box-shadow:0 1px 4px rgba(0,0,0,.1);
+}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>27. Link (rongin, underline nai)</span><span class="pg-where">253 Q1, 251 Q2</span></div>
+    <div class="pg-demo p27">
+<a class="lk">Create Your Website Now</a>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;a class=&quot;lk&quot;&gt;Create Your Website Now&lt;/a&gt;</pre>
+        <pre>.lk {
+  color:#1d78f0;
+  text-decoration:none;      /* underline tule dey */
+  font-weight:bold;
+  cursor:pointer;
+}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>28. Simple stat card (label + number)</span><span class="pg-where">253 Q2</span></div>
+    <div class="pg-demo p28">
+<div style="background:#EBEBEB;padding:14px"><div class="sc"><div class="sl">Tasks Completed</div><div class="sn">17</div></div></div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div style=&quot;background:#EBEBEB;padding:14px&quot;&gt;&lt;div class=&quot;sc&quot;&gt;&lt;div class=&quot;sl&quot;&gt;Tasks Completed&lt;/div&gt;&lt;div class=&quot;sn&quot;&gt;17&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</pre>
+        <pre>.sc {
+  width:220px; padding:20px;
+  background:#fff; border-radius:12px;   /* shada card, gol kona */
+}
+.sl {font-size:14px; color:#555}          /* chhoto halka label */
+.sn {font-size:28px; font-weight:bold; margin-top:8px}   /* boro number */</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>29. Revenue card (Last Week niche)</span><span class="pg-where">253 Q2</span></div>
+    <div class="pg-demo p29">
+<div style="background:#EBEBEB;padding:14px"><div class="rev"><div><div class="rl">Revenue</div><div class="rn">30,000/-</div></div><div class="rl">Last Week</div></div></div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div style=&quot;background:#EBEBEB;padding:14px&quot;&gt;&lt;div class=&quot;rev&quot;&gt;&lt;div&gt;&lt;div class=&quot;rl&quot;&gt;Revenue&lt;/div&gt;&lt;div class=&quot;rn&quot;&gt;30,000/-&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;rl&quot;&gt;Last Week&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</pre>
+        <pre>.rev {
+  width:220px; height:180px; padding:20px;
+  background:#fff; border-radius:12px;
+  display:flex; flex-direction:column;
+  justify-content:space-between;   /* ekta upore, ekta ekdom niche */
+}
+.rl {font-size:14px; color:#555}
+.rn {font-size:28px; font-weight:bold; margin-top:8px}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>30. Header user (naam + avatar)</span><span class="pg-where">253 Q2</span></div>
+    <div class="pg-demo p30">
+<div class="user">
+  <div class="admin">
+    <span>John Smith</span>
+    <span class="ad">Admin</span>
+  </div>
+  <div class="js">JS</div>
+</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;user&quot;&gt;
+  &lt;div class=&quot;admin&quot;&gt;
+    &lt;span&gt;John Smith&lt;/span&gt;
+    &lt;span class=&quot;ad&quot;&gt;Admin&lt;/span&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;js&quot;&gt;JS&lt;/div&gt;
+&lt;/div&gt;</pre>
+        <pre>.user {display:flex; align-items:center; gap:10px}   /* naam + avatar pashapashi */
+.admin {
+  display:flex; flex-direction:column;   /* naam upore, role niche */
+  font-size:13px;
+}
+.ad {color:#918f8c}                      /* role halka rong */
+.js {
+  width:44px; height:44px; border-radius:50%;
+  background:#536FFE; color:#fff; font-weight:bold;
+  display:flex; justify-content:center; align-items:center;
+}</pre>
+      </div>
+    </details>
+  </div>
+  <div class="pg-part">
+    <div class="pg-head"><span>31. Gradient button (Register)</span><span class="pg-where">252 Q2</span></div>
+    <div class="pg-demo p31">
+<div class="btn1">Register</div>
+    </div>
+    <details>
+      <summary>Code dekho (copy korar jonno, prefix chhara)</summary>
+      <div class="pg-code">
+        <pre>&lt;div class=&quot;btn1&quot;&gt;Register&lt;/div&gt;</pre>
+        <pre>.btn1 {
+  display:inline-block;
+  padding:12px 24px; border-radius:6px;
+  color:#fff; font-weight:bold;
+  background:linear-gradient(to right, blue, gold);  /* bam theke daan */
+}</pre>
+      </div>
+    </details>
+  </div>
+</body>
+</html>
